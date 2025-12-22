@@ -1,9 +1,9 @@
 import 'package:bank_system/core/app_theem.dart';
-import 'package:bank_system/layout/appbar_admin.dart';
-import 'package:bank_system/screen/account_state_page.dart';
-import 'package:bank_system/screen/aprove_transction_page.dart';
-import 'package:bank_system/screen/manage_account_page.dart';
-import 'package:bank_system/screen/manage_user_page.dart';
+import 'package:bank_system/view/layout/appbar_admin.dart';
+import 'package:bank_system/view/screen/account_state_page.dart';
+import 'package:bank_system/view/screen/aprove_transction_page.dart';
+import 'package:bank_system/view/screen/manage_account_page.dart';
+import 'package:bank_system/view/screen/manage_user_page.dart';
 import 'package:flutter/material.dart';
 import 'admin_sidebar.dart';
 
